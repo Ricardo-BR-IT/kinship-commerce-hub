@@ -1,0 +1,33 @@
+{
+  "slug": "kinship-commerce-hub",
+  "name": "Kinship Commerce Hub",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • AI Genealogy & Social Commerce",
+  "pitch_summary": "Boost average order value by 27% and reduce churn by 18% through AI‑driven kinship matching that auto‑generates VIP badges and instant PIX checkout via Instagram comments/DMs, all orchestrated through Meta Graph API and WhatsApp Cloud.",
+  "price_display": "$129/mo",
+  "actions": [
+    "compute_kinship_score",
+    "issue_vip_badge",
+    "process_pix_payment"
+  ],
+  "sample_payload": {
+    "user_id": "17891234567890123",
+    "target_user_id": "17897654321098765",
+    "profile_data": {
+      "birth_year": 1985,
+      "last_name": "Silva",
+      "city": "São Paulo"
+    },
+    "cronocoins_balance": 4500,
+    "pix_key": "email@example.com",
+    "checkout_amount": 149.9,
+    "is_vip": false
+  },
+  "scopes": [
+    "pages_manage_posts",
+    "instagram_basic",
+    "whatsapp_business_management",
+    "ads_read"
+  ],
+  "payment_url": "https://buy.stripe.com/fZufZj7c5bSq0hK5bZ9N02g"
+}
